@@ -1,0 +1,6 @@
+{
+  "name": "DomiNations Account Safe Shop",
+  "description": "An SEO-optimized, highly secure hub for showcases and safe transactions of premium DomiNations mobile strategy game accounts, connected via Discord.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
