@@ -228,8 +228,8 @@ export default function ListingCard({ account, onContact }: ListingCardProps) {
 
       {/* INSPECT DETAIL MODAL */}
       {showDetailModal && (
-        <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/85 backdrop-blur-md animate-fade-in" id="inspect-modal-backdrop">
-          <div className="relative w-full max-w-2xl frosted-panel-strong rounded-xl overflow-hidden shadow-2xl max-h-[90vh] flex flex-col">
+        <div className="fixed inset-0 z-50 flex items-end sm:items-center justify-center sm:p-4 bg-black/85 backdrop-blur-md animate-fade-in" id="inspect-modal-backdrop">
+          <div className="relative w-full sm:max-w-2xl frosted-panel-strong rounded-t-2xl sm:rounded-xl overflow-hidden shadow-2xl flex flex-col" style={{maxHeight: '92dvh'}}>
 
             {/* Header image and close */}
             <div className="relative h-44 bg-slate-950">
@@ -242,7 +242,7 @@ export default function ListingCard({ account, onContact }: ListingCardProps) {
               />
               <button
                 onClick={() => setShowDetailModal(false)}
-                className="absolute top-4 right-4 z-20 w-8 h-8 rounded-full bg-slate-900/80 text-gray-400 hover:text-white flex items-center justify-center border border-white/10 transition-colors cursor-pointer"
+                className="absolute top-3 right-3 z-20 w-9 h-9 rounded-full bg-slate-900/90 text-gray-400 hover:text-white flex items-center justify-center border border-white/10 transition-colors cursor-pointer text-lg font-bold"
               >
                 ✕
               </button>
@@ -306,7 +306,7 @@ export default function ListingCard({ account, onContact }: ListingCardProps) {
               </div>
 
               {/* Wonders & Generals row */}
-              <div className="grid sm:grid-cols-2 gap-5 pt-2">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
                 <div className="bg-slate-950/40 p-3.5 rounded-lg border border-white/5">
                   <h5 className="font-display font-bold text-xs text-slate-100 text-left uppercase tracking-wider mb-2 border-b border-white/5 pb-1 flex items-center gap-1.5">
                     <Award className="w-3.5 h-3.5 text-indigo-400" /> Map Wonders
@@ -367,7 +367,7 @@ export default function ListingCard({ account, onContact }: ListingCardProps) {
             </div>
 
             {/* Sticky Action Footer inside Modal */}
-            <div className="bg-slate-950/90 border-t border-white/5 p-4 flex flex-col sm:flex-row gap-3.5 sm:items-center sm:justify-between">
+            <div className="bg-slate-950/90 border-t border-white/5 p-4 flex flex-col sm:flex-row gap-3 sm:items-center sm:justify-between">
               <div>
                 <p className="text-[10px] text-gray-400 uppercase tracking-wider font-mono">Consolidated Price</p>
                 <p className="text-xl font-bold font-mono text-white">${account.price} USD</p>
@@ -376,7 +376,7 @@ export default function ListingCard({ account, onContact }: ListingCardProps) {
               <div className="flex flex-col sm:flex-row gap-2">
                 <button
                   onClick={handleCopyDiscordTemplate}
-                  className="flex items-center justify-center space-x-1 px-4 py-2 rounded-lg text-xs font-mono bg-white/5 hover:bg-white/10 text-indigo-300 border border-white/10 transition-colors cursor-pointer"
+                  className="flex items-center justify-center space-x-1 px-4 py-2.5 rounded-lg text-xs font-mono bg-white/5 hover:bg-white/10 text-indigo-300 border border-white/10 transition-colors cursor-pointer"
                 >
                   <Copy className="w-3.5 h-3.5" />
                   <span>{copiedTemplate ? 'Copied Template!' : 'Copy Discord Msg'}</span>

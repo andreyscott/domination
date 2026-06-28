@@ -52,7 +52,7 @@ export default function ShowcasePage() {
   return (
     <div className="space-y-10">
       {/* ATMOSPHERIC HERO SECTION */}
-      <div className="relative rounded-2xl overflow-hidden frosted-panel p-8 sm:p-12 mb-10 shadow-2xl text-left">
+      <div className="relative rounded-2xl overflow-hidden frosted-panel p-5 sm:p-8 lg:p-12 mb-10 shadow-2xl text-left">
         {/* Ambient gold glow particle bubbles */}
         <div className="absolute top-1/4 right-[10%] w-64 h-64 bg-indigo-500/10 rounded-full blur-3xl pointer-events-none glow-pulsing" />
 
@@ -102,7 +102,7 @@ export default function ShowcasePage() {
         </div>
 
         {/* Dynamic live statistics counters */}
-        <div className="mt-8 pt-6 border-t border-white/5 grid grid-cols-2 sm:grid-cols-4 gap-6 text-left shrink-0">
+        <div className="mt-8 pt-6 border-t border-white/5 grid grid-cols-2 sm:grid-cols-4 gap-4 text-left shrink-0">
           <div>
             <p className="text-2xl font-bold font-mono text-cyan-400">4+</p>
             <p className="text-[10px] text-gray-400 uppercase tracking-wider font-mono">Verified Ages Available</p>
@@ -132,7 +132,7 @@ export default function ShowcasePage() {
             <span>Refine Showcase Catalog</span>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 text-xs">
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 sm:gap-4 text-xs">
             {/* Age Filter */}
             <div className="space-y-1">
               <label className="block text-[10px] uppercase font-mono tracking-wider text-gray-400">Filter by Civilization Age</label>
@@ -243,8 +243,8 @@ export default function ShowcasePage() {
 
       {/* DISCORD TRANSACTION MODAL popup */}
       {selectedContactAccount && (
-        <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/85 backdrop-blur-md animate-fade-in" id="contact-safe-backdrop">
-          <div className="relative w-full max-w-md frosted-panel-strong rounded-xl overflow-hidden shadow-2xl p-6 text-left space-y-5">
+        <div className="fixed inset-0 z-50 flex items-end sm:items-center justify-center sm:p-4 bg-black/85 backdrop-blur-md animate-fade-in" id="contact-safe-backdrop">
+          <div className="relative w-full max-w-md frosted-panel-strong rounded-t-2xl sm:rounded-xl overflow-hidden shadow-2xl p-5 sm:p-6 text-left space-y-4 max-h-[90vh] overflow-y-auto">
             <div className="flex justify-between items-start">
               <div className="flex items-center space-x-2.5">
                 <div className="w-8 h-8 rounded-full bg-indigo-950 border border-indigo-500 flex items-center justify-center text-indigo-300 font-mono text-xs font-black shrink-0">
